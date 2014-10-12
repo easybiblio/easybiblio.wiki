@@ -1,9 +1,16 @@
 # Introduction
-
 Easy Biblio, a Book Lending System made easy.
-It will help you control the lending of books from your library
-to its participants.
+It will help you control the lending of books from your library to its participants.
+
+**For the moment** (12/10/2014), the language of the system is FRENCH.
+Looking for contributor to make it localized to other languages (like English, Portuguese, etc).
 
 # Used technologies
 * PHP
 * MySQL
+
+# How to install
+1. Put the code in a folder where your Apache has access (like your htdocs)
+1. Create a MySQL Database in your system using the file inside the folder \db.
+1. Update the file medoo.min.php and include your $server, $username, $password and $database_name according to your configuration.
+1. Open index.php in your Web Browser and you are ready to go!
