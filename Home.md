@@ -14,3 +14,4 @@ Looking for contributor to make it localized to other languages (like English, P
 1. Create a MySQL Database in your system using the file inside the folder \database.
 1. Update the file configuration.php and include your $server, $username, $password and $database_name according to your configuration.
 1. Open index.php in your Web Browser and you are ready to go!
+1. You may want to adapt _header.php to include your own header for your EasyBiblio installation ;-)
