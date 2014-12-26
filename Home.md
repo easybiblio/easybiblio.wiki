@@ -6,6 +6,10 @@ It will help you control the lending of books from your library to its participa
 * PHP
 * MySQL
 
+# Demo site
+See a live demo website here:
+http://www.easybiblio.com/demo
+
 # How to install
 1. The code in the folder server, put it in a folder where your Apache has access (like your htdocs)
 1. Create a MySQL Database in your system using the file inside the folder \database.
