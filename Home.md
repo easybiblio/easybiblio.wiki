@@ -1,9 +1,6 @@
 # Introduction
-Easy Biblio, a Book Lending System made easy.
+EasyBiblio, a Book Lending System made easy.
 It will help you control the lending of books from your library to its participants.
-
-**For the moment** (12/10/2014), the language of the system is FRENCH.
-Looking for contributor to make it localized to other languages (like English, Portuguese, etc).
 
 # Used technologies
 * PHP
